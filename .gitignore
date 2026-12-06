@@ -1,0 +1,19 @@
+.venv/
+__pycache__/
+.DS_Store
+.claude/settings.local.json
+
+# Saved runs and downloaded buffers. state.pt is 503 MB and GitHub refuses files over 100 MB.
+data/
+
+# Made by running the Procgen notebook outside Colab (see its header, "Outside Colab")
+simple_runs_procgen_local/
+procgen_pkg/
+procgen_pkg_whl/
+env/
+*.log
+procgen_extension/SimPLe_Procgen.py
+procgen_extension/SimPLe_Procgen.txt
+
+# A working folder for running a copy of the notebook on another machine
+simple_procgen/
